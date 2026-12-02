@@ -1607,3 +1607,11 @@ body.scroll-locked {
 .glimpse-card:hover img {
   transform: scale(1.06);
 }
+
+/* ─── Invitation card: balanced, centred text on mobile ─── */
+.inv-cordially, .inv-grandson, .inv-son { text-wrap: balance; max-width: 30ch; margin-left: auto; margin-right: auto; }
+.inv-grandson, .inv-son { max-width: 26ch; line-height: 1.5; }
+@media (max-width: 480px) {
+  .inv-card { padding: 44px 20px; }
+  .inv-cordially { font-size: 1.05rem; line-height: 1.7; }
+}
